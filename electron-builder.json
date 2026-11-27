@@ -28,15 +28,5 @@
     "createDesktopShortcut": true,
     "createStartMenuShortcut": true,
     "include": "electron/installer.nsh"
-  },
-  "mac": {
-    "target": ["dmg"],
-    "icon": "public/pwa-512x512.png",
-    "category": "public.app-category.utilities"
-  },
-  "linux": {
-    "target": ["AppImage"],
-    "icon": "public/pwa-512x512.png",
-    "category": "Utility"
   }
 }
