@@ -10,9 +10,6 @@
     "electron/**/*",
     "public/pwa-512x512.png"
   ],
-  "extraMetadata": {
-    "main": "electron/main.cjs"
-  },
   "win": {
     "target": [
       {
@@ -21,6 +18,7 @@
       }
     ],
     "icon": "public/pwa-512x512.png",
+    "signAndEditExecutable": false,
     "artifactName": "OpenCopy-Setup-${version}.${ext}"
   },
   "nsis": {

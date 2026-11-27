@@ -2,6 +2,11 @@
   "name": "opencopy",
   "private": true,
   "version": "1.0.0",
+  "description": "Open-source high-speed file transfer utility with chunked buffering and checksum verification.",
+  "author": {
+    "name": "OpenCopy Contributors"
+  },
+  "main": "electron/main.cjs",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
