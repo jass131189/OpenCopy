@@ -15,23 +15,26 @@ jobs:
     name: Build OpenCopy-Setup.exe (Windows x64)
     runs-on: windows-latest
 
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: false
+
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Set up Node.js 20
-        uses: actions/setup-node@v4
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build production web bundle
         run: npm run build
 
       - name: Install Electron & electron-builder
-        run: npm install --no-save electron electron-builder
+        run: npm install --no-save --legacy-peer-deps electron electron-builder
 
       - name: Compile Windows NSIS installer (.exe)
         run: npx electron-builder --win --config electron-builder.json
