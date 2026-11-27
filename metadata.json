@@ -1,0 +1,6 @@
+{
+  "name": "OpenCopy",
+  "description": "Open-source high-speed file transfer utility with chunked buffering, smart collision resolution, and cryptographic hash verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

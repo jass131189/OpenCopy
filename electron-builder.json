@@ -1,0 +1,44 @@
+{
+  "appId": "org.opencopy.utility",
+  "productName": "OpenCopy",
+  "copyright": "MIT License - OpenCopy Contributors",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "public/pwa-512x512.png"
+  ],
+  "extraMetadata": {
+    "main": "electron/main.cjs"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/pwa-512x512.png",
+    "artifactName": "OpenCopy-Setup-${version}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "include": "electron/installer.nsh"
+  },
+  "mac": {
+    "target": ["dmg"],
+    "icon": "public/pwa-512x512.png",
+    "category": "public.app-category.utilities"
+  },
+  "linux": {
+    "target": ["AppImage"],
+    "icon": "public/pwa-512x512.png",
+    "category": "Utility"
+  }
+}
